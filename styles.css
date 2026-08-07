@@ -914,6 +914,13 @@ h1 {
   font-weight: 600;
 }
 
+.location-cards .location-hours {
+  margin-bottom: 0.65rem;
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
 .fax-section {
   padding-block: 2rem;
 }
@@ -974,8 +981,35 @@ h1 {
   object-fit: cover;
 }
 
+.article-card .article-card__visual {
+  display: grid;
+  place-items: center;
+  min-height: 180px;
+  padding: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.08em;
+}
+
+.article-card__visual--prevention {
+  background: linear-gradient(135deg, #0c63d4, #41a5e8);
+}
+
+.article-card__visual--family {
+  background: linear-gradient(135deg, #c45500, #f28c28);
+}
+
+.article-card__visual--community {
+  background: linear-gradient(135deg, #12345a, #277aae);
+}
+
 .article-card div {
   padding: 1.4rem;
+}
+
+.article-card p {
+  margin-bottom: 1rem;
 }
 
 .text-link {
