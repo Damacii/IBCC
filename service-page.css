@@ -119,6 +119,8 @@ p, li { color: var(--text); line-height: 1.7; }
 }
 
 .nav-dropdown__trigger--portal::after { display: none; }
+.nav-menu .nav-dropdown__trigger--portal:hover,
+.nav-menu .nav-dropdown__trigger--portal:focus-visible { color: #fff; }
 
 .nav-dropdown__menu {
   position: absolute;
@@ -352,7 +354,7 @@ h1 {
   background: #fff;
 }
 .button--ghost:hover {
-  background: var(--orange-soft);
+  background: #c45500;
   color: #fff;
 }
 .layout {

@@ -104,7 +104,7 @@ if (locationMap && locationMapLink && locationCards.length) {
 
 const footer = document.querySelector('.footer');
 
-if (mainScript) {
+if (mainScript && !window.location.hash) {
   const loaderLogoUrl = new URL('assets/imperial_beach_community_clinic_logo.svg', new URL('.', mainScript.src)).href;
   const pageLoader = document.createElement('div');
 
