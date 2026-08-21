@@ -158,8 +158,13 @@ li {
 }
 
 .brand {
-  max-width: 350px;
+  width: min(420px, 42vw);
   flex-shrink: 0;
+}
+
+.brand img {
+  width: 100%;
+  height: auto;
 }
 
 .nav-menu {
@@ -264,6 +269,12 @@ li {
 
 .nav-dropdown__menu a:hover {
   background: rgba(255, 255, 255, 0.8);
+}
+
+.nav-dropdown__menu--portal a:hover,
+.nav-dropdown__menu--portal a:focus-visible {
+  background: var(--blue);
+  color: #fff;
 }
 
 .nav-dropdown:hover .nav-dropdown__menu,
@@ -1268,6 +1279,10 @@ h1 {
 
   .nav {
     position: relative;
+  }
+
+  .brand {
+    width: min(320px, 52vw);
   }
 
   .nav-menu.is-open {
